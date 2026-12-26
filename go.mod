@@ -3,7 +3,7 @@ module github.com/xyenon/smart-suggestion
 go 1.26.0
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.25.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.27.0
 	github.com/charmbracelet/x/vt v0.1.2
 	github.com/creack/pty v1.1.24
 	github.com/openai/openai-go/v3 v3.111.0
