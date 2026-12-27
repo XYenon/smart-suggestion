@@ -16,8 +16,8 @@ github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1 h1:0O6j18nQDo
 github.com/AzureAD/microsoft-authentication-library-for-go v1.10.1/go.mod h1:xdYAf5bjkOpsd3auA8riiJW4vneBubt9caavL7626jQ=
 github.com/XYenon/charmbracelet-x/vt v0.0.0-20260914053343-b987644006ee h1:1t4MEHH99+xgFeWAMaQgRs4Ned01fJFaxRLkJkbygno=
 github.com/XYenon/charmbracelet-x/vt v0.0.0-20260914053343-b987644006ee/go.mod h1:u1LOIABor9JqY54oZdktK3TCRrgzP6tzHrDYx1nd3wY=
-github.com/anthropics/anthropic-sdk-go/v2 v2.25.0 h1:IvCNQooA0NubP1g10iGC7kjnqUM4pfRP234gBzBYYEw=
-github.com/anthropics/anthropic-sdk-go/v2 v2.25.0/go.mod h1:BNnpwTpGVAmxFvpLmI8K61rZqFbzhJIYzg19qiMIN7g=
+github.com/anthropics/anthropic-sdk-go/v2 v2.27.0 h1:rLufG84cyu/iwXsJgTQpaVil9bqGQLSLzMv9ipPKeUk=
+github.com/anthropics/anthropic-sdk-go/v2 v2.27.0/go.mod h1:BNnpwTpGVAmxFvpLmI8K61rZqFbzhJIYzg19qiMIN7g=
 github.com/aws/aws-sdk-go-v2 v1.47.8 h1:fuClo7Un+Bi0EDTnSIPWxVEoJcze+wkGzNA4Vo3jRcQ=
 github.com/aws/aws-sdk-go-v2 v1.47.8/go.mod h1:I8lFSH4MGrZiw2m7miCrRYHsgpC1+HW8uiVGOiPYPcw=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.6.3 h1:tW1/Rkad38LA15X4UQtjXZXNKsCgkshC3EbmcUmghTg=
